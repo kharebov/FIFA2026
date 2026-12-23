@@ -20,6 +20,18 @@ export function Footer() {
             </a>
             .
           </span>
+          <span>
+            Ще один наш проєкт:{" "}
+            <a
+              href="https://bottlecheck.org/"
+              target="_blank"
+              rel="noopener"
+              className="underline hover:text-zinc-700 dark:hover:text-zinc-300"
+            >
+              BottleCheck
+            </a>{" "}
+            — порівняння цін на віскі в українських магазинах.
+          </span>
         </div>
         <nav className="flex gap-4">
           <Link href="/matches" className="hover:underline">
